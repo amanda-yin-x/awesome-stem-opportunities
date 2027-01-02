@@ -51,7 +51,7 @@ Primary geographic focus: **United States and Canada**, though some programs hav
 
 ## All Opportunities
 
-> **Last updated:** 2027-01-01 | **Total:** 29 opportunities
+> **Last updated:** 2027-01-02 | **Total:** 29 opportunities
 
 ### Upcoming Deadlines
 
